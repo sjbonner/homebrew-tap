@@ -44,6 +44,10 @@ jobs:
       - name: Show formula diff
         run: git diff
 
+      - name: Install gcc and openblas
+        run: |
+          brew install gcc openblas
+
       - name: Install tap from checkout
         run: |
           brew tap sjbonner/tap "$GITHUB_WORKSPACE"
